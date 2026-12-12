@@ -1,0 +1,22 @@
+# -*- coding: utf-8 -*-
+T = {
+1:"Chào anh.",
+2:"Chào anh Andreas.",
+3:"Việc bếp núc thế nào rồi? Thầy Wojslav bắt cậu làm vất vả lắm hả?",
+4:"Cũng không đến nỗi. Thầy Wojslav tốt với tôi lắm.",
+5:"Chỉ có Cha viện phụ với thầy tu viện phó là khó tính thôi.",
+6:"Sao lại thế?",
+7:"Tôi không nên than phiền. Chỉ là các ngài thích món ăn theo kiểu riêng, mà tôi thì nấu chưa giỏi lắm.",
+8:"Tôi chắc rồi thầy Wojslav sẽ dạy cậu đến nơi đến chốn.",
+9:"Thầy Aedoc cũng chê đồ ăn, nhưng thầy ấy chê với thầy Wojslav.",
+10:"Mà thầy Aedoc thì biết gì về ăn uống chứ? Thầy ấy đến từ Cornwall cơ mà.",
+11:"Tôi còn chẳng biết chỗ đó ở đâu.",
+13:"Đó là một vùng đất ở phía tây, bên kia biển, người ta ở đó chỉ ăn toàn cá.",
+14:"Nghe khổ thật, nhưng thầy ấy lúc nào cũng chê đúng món đó - món cá.",
+15:"Tôi nghĩ thầy ấy chỉ thích than phiền thôi. Đừng nản, thầy Lukas. Cậu vẫn đang học mà.",
+16:"Cảm ơn anh. Hẹn gặp lại, Andreas.",
+17:"Hẹn gặp lại.",
+18:"Các thầy cần ăn đa dạng hơn. Có muốn tôi hái ít nấm trong rừng về không?",
+19:"Tôi biết hết các loại nấm <green>ngon nhất</green> đấy.",
+20:"Nếu anh nghĩ vậy là có ích. Tôi chỉ dùng những gì có trong hầm thôi.",
+}

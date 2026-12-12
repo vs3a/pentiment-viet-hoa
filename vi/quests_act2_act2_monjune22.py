@@ -1,0 +1,21 @@
+# -*- coding: utf-8 -*-
+T = {
+0:'Viếng Thăm Cố Nhân',
+4:'Đến gặp Claus',
+6:'Cuộc hội ngộ lạnh lẽo',
+8:'Đi ngủ',
+10:'Lời mời của viện phụ',
+14:'Bài diễn văn của Otto',
+18:'Những gương mặt xưa',
+20:'Linh ảnh thứ hai',
+22:'Đến nhà Gertner dùng bữa tối',
+10000:'',
+10004:'Trở lại Kiersau, trở lại Tassing, tôi thấy thật lạ lẫm. Đã nhiều năm tôi không nói chuyện với ai ở đây. Tôi nên ghé nhà Claus xem anh ấy dạo này ra sao.',
+10006:'Claus không vui khi gặp tôi. Lẽ ra tôi nên viết thư trả lời anh ấy khi anh ấy báo tin về Marie và Bert. Giờ có làm gì cũng muộn rồi.\n\nAnh ấy đang in truyền đơn cho Otto để quảng bá những yêu cầu của nông dân. Anh ấy bảo tôi nên ra bãi đất chung nghe Otto diễn thuyết trước dân thị trấn.',
+10008:'Nhà Gertner đã sa sút. Bữa tối đạm bạc và câu chuyện thì ảm đạm. Peter còn giận dữ hơn trước về cách viện phụ cai trị Tassing.\n\nMột kết thúc buồn cho ngày đầu tiên của chúng tôi ở đây. Đã đến lúc nghỉ ngơi.',
+10010:'Tôi gặp Thầy Guy bên ngoài nhà thờ thị trấn. Thầy chuyển lời mời của viện phụ, mời tôi đến mua sách ở thư viện. Mẹ Illuminata sẽ đợi tôi ở đó vào sáng mai.',
+10014:'Gần như cả Tassing đều đến nghe Otto diễn thuyết. Ông ấy nói về nhiều vấn đề mà cả dân thị trấn lẫn nông dân đều gặp phải vì những quy định của viện phụ. Hầu hết mọi người đồng tình với ông, nhưng Lenhardt Müller và Hanna Bergeryn lo ngại việc công tước can thiệp.\n\nÔng cũng úp mở rằng mình đã nhận được một dấu hiệu Chúa ban ơn và định tiết lộ vào Ngày Thánh Gioan.',
+10018:'Tôi gặp Otto Zimmerman và Martin Bauer đang bàn chuyện với nhau trên đồng cỏ. Martin đi phiêu bạt trở về như người đã đổi khác. Otto bảo tôi lát nữa đến bãi đất chung. Tôi sẽ đến đó sau khi nói chuyện với Claus.',
+10020:'Khi Caspar và tôi đi ngang nhà thờ thị trấn, chúng tôi nghe Sơ Amalie lại có một linh ảnh lạ. Sơ nói về "tội của Saul" và Kinh Tối. Đó là điềm gở đáng lo, nhất là khi nhớ lại chuyện đã xảy ra lần trước tôi chứng kiến một linh ảnh của Sơ.',
+10022:'Tôi gặp Clara và Eva ở bãi đất chung. Clara mời chúng tôi đến dùng bữa tối với cả nhà. Khi sẵn sàng, tôi nên đến nông trại.',
+}

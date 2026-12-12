@@ -1,0 +1,21 @@
+# -*- coding: utf-8 -*-
+T = {
+1:"Cháu chào chú Andreas.",
+2:"Chú Andreas!",
+3:"Chú giúp cháu một việc được không? Cháu không cho bố mẹ xem được vì đây là <whisper>bí mật</whisper>.",
+4:"Chú giữ bí mật được mà.",
+5:"Là một mảnh giấy, nhưng cháu không tự đọc được. Cháu thấy mực tím đẹp quá.",
+7:"",
+8:"\"Hắn biết ngươi là ai rồi. Hắn sẽ không dừng lại đâu. Ở Tòa thị chính. Sau lửa Đêm Thánh Gioan.\"",
+13:"Chú nghĩ nó nghĩa là gì hả chú Andreas?",
+14:"Ai đưa mảnh giấy này cho \"Martin\" thì biết rằng Otto đã phát hiện ra bí mật của hắn.",
+15:"Mảnh giấy này hẳn là lời cảnh báo. Kẻ giết Otto có một bí mật không muốn ai phát hiện. ",
+16:"Cháu tìm thấy nó ở nhà Bauer. Nó cứ nằm chỏng chơ đấy, thế là cháu cầm luôn.",
+17:"Chú cứ giữ tờ giấy đi, chú Andreas. Nhưng đừng nói với ai là chú lấy nó ở đâu nhé, chú hứa đi?",
+18:"Hay quá! Gặp chú sau nhé, chú Andreas!",
+19:"Tạm biệt cháu, Anna. Ngoan nhé.",
+21:"Hừm. Hẳn là Otto đã biết thân phận thật của Martin. Cháu tìm thấy cái này ở đâu thế, Anna?",
+24:"Cháu tìm thấy cái này ở đâu thế, Anna?",
+25:"Đây là bí mật của chú cháu mình. ",
+27:"Chú sẽ không nói đâu.",
+}

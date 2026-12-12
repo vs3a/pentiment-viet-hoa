@@ -1,0 +1,23 @@
+# -*- coding: utf-8 -*-
+T = {
+0:"Cuộc họp ở Tòa thị chính",
+2:"Lấy bản phác thảo bích họa",
+4:"Đến Tòa thị chính",
+6:"Về nhà",
+8:"Viết thư cho Esther",
+11:"Đi ngủ",
+12:"Vụ tấn công",
+14:"Thuyết phục hội đồng",
+16:"Viết thư cho Mẹ Illuminata",
+18:"Đi ngủ",
+10000:"",
+10002:"Ötz bảo bố đang tìm mình. Mình cần lấy bản phác thảo bích họa trong xưởng ở nhà, rồi mang đến Tòa thị chính. Chắc chúng đang nằm trên bàn làm việc của bố, gần chỗ máy in. ",
+10004:"Mình đã tìm thấy bản phác thảo... và một mảnh giấy lạ. Lát nữa mình sẽ hỏi bố về nó.\n\nNhưng giờ mình phải mang chúng đến Tòa thị chính ở bãi chung phía bắc.",
+10006:"Khi mình đến Tòa thị chính, bố đang cãi nhau với tất cả mọi người trong hội đồng về việc bức bích họa nên kể gì về lịch sử Tassing và Kiersau.\n\nBố giận quá nên bỏ về. Hội đồng nhờ mình khuyên bố hiểu cho quan điểm của họ. Mà chính mình cũng chưa chắc đã hiểu quan điểm của họ.\n\nMình nên về nhà xem bố thế nào.",
+10008:"Bố cảm thấy áp lực rất nặng nề phải kể đúng lịch sử của thị trấn trong bức bích họa. Bố nghĩ mình đã phụ lòng bạn bè trong cuộc nổi dậy, và coi đây là cách để sửa lại điều đó.\n\nBố đã đi ngủ rồi, nên mình sẽ ngồi vào bàn viết thư cho Esther ở Praha.",
+10011:"Mong là Esther sớm hồi âm. Khuya rồi. Mình nên đi nghỉ thôi.",
+10012:"Có tiếng động đánh thức mình giữa đêm. Khi chạy ra xưởng, mình thấy bố nằm dưới đất, máu chảy thành vũng. Ai lại làm thế với bố, và vì sao?",
+10014:"Vết thương ở đầu bố rất nặng. Bác sĩ Stolz nói bố sẽ không qua khỏi. Sớm muộn gì bố cũng sẽ chết vì vết thương này. Mình vẫn chưa chấp nhận được chuyện đó. Việc tốt nhất mình có thể làm là giúp bố bớt đau và cùng bác sĩ Stolz kéo dài thời gian cho bố.\n\nMình đã thuyết phục hội đồng để mình gánh vác bức bích họa thay bố. Họ còn nghi ngờ, nhưng bố nhất quyết bảo họ giao việc này cho mình. Mình chỉ mong vẽ xong kịp để bố được thấy.",
+10016:"Mẹ Illuminata là người giữ thư viện cuối cùng và là nữ tu viện phó cuối cùng của Kiersau. Bố nghĩ Mẹ có thể biết điều gì đó về lịch sử thuở đầu của Tassing, giúp được mình vẽ bích họa. Mình nên viết thư cho Mẹ ngay.",
+10018:"Mình đã viết thư cho Mẹ Illuminata để hỏi về lịch sử thuở đầu của Tassing. Mong Mẹ sẽ kể được điều gì hữu ích.\n\nKhuya rồi. Mình nên đi ngủ thôi.",
+}

@@ -1,0 +1,23 @@
+# -*- coding: utf-8 -*-
+T = {
+1:"Cầu <red>Chúa</red> ban phước cho ông, ông Maler. ",
+2:"Cầu <red>Chúa</red> ban phước cho ông, ông Maler. ",
+3:"<shake>Ôi!</shake>",
+4:"Xin lỗi Sơ. ",
+5:"Sơ không sao chứ?",
+6:"Cầu <red>Chúa</red> ban phước cho Sơ, Sơ Sophie. Thật vui được gặp lại Sơ. ",
+7:"Ông cũng vậy, ông Maler. ",
+8:"Khu vườn trông đẹp tuyệt. Sơ chăm sóc nó khéo quá.",
+10:"Tôi không làm phiền Sơ nữa. Cầu <red>Chúa</red> ban phước cho Sơ. ",
+11:"Đã lâu rồi, ông Maler ạ, nhưng tôi phải nhắc ông về lời khấn của tôi.",
+12:"Tôi không được trò chuyện với đàn ông.",
+13:"À, đúng rồi. Xin Sơ thứ lỗi.",
+14:"Cầu <red>Chúa</red> ban phước cho ông, ông Maler. ",
+15:"Ông cũng vậy, ông Maler. ",
+16:"Tôi...",
+17:"Vâng. ",
+18:"Không có gì đâu.",
+19:"Chỉ là hôm nay tôi hơi bồn chồn thôi. ",
+20:"Cầu <red>Chúa</red> ban phước cho ông. ",
+22:"Ông Maler. Tôi không thấy ông đứng đó.",
+}

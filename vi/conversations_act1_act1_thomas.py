@@ -1,0 +1,21 @@
+# -*- coding: utf-8 -*-
+T = {
+1:"<red>Chúa</red> ở cùng con, Andreas.",
+4:"<red>Chúa</red> chăm lo cho đàn chiên của <red>Ngài</red>, nhưng đôi khi chuồng chiên cũng cần bàn tay người trần gian.",
+5:"Thưa Cha, con nói rồi đấy, nước rút nhanh ở chỗ này như vậy là không hay đâu. ",
+6:"À, chào con, họa sĩ Maler.",
+7:"Chào Cha Thomas.",
+9:"Ồ, ừ. Lucky lại nhắc Cha rằng mưa lớn có thể làm hỏng nền móng.",
+17:"Ừm.",
+19:"Việc ấy sẽ được lo liệu. <red>Chúa</red> ở cùng con, Andreas.",
+20:"Và ở cùng Cha nữa, Cha Thomas. Hẹn gặp lại Cha.",
+21:"Nó đang làm hỏng nền móng. Phải có người xem xét thôi.",
+22:"Cha hiểu, nhưng nếu đào ở đây, con có thể làm động đến những thi thể đang phân hủy trong sân.",
+23:"Dĩ nhiên rồi, thưa Cha, nhưng đằng nào họ cũng sẽ bị đào lên lại mà.\n",
+24:"Ừ, ừ, nhưng sao lại quấy rầy họ khi không cần thiết?",
+25:"Nhà thờ là của Cha, nhưng Cha không thể hoãn mãi được. Nền móng sẽ nứt mất.",
+26:"Cha hiểu. Có lẽ đợi sau khi dời bớt hài cốt vào nhà hài cốt. Cảm ơn con, Lucky.",
+27:"Con không cố ý nghe lén đâu ạ.",
+28:"Nhà thờ có chuyện gì không ạ?",
+29:"Ồ, đừng lo. Lucky chỉ nhắc Cha rằng mưa lớn có thể làm hỏng nền móng thôi.",
+}

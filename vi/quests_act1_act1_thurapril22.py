@@ -1,0 +1,21 @@
+# -*- coding: utf-8 -*-
+T = {
+0:"Cơn lũ",
+10:"Buổi sáng giông bão",
+11:"Tiếng thét kinh hoàng",
+12:"Bữa trưa theo lệnh Florian",
+13:"Bốn kẻ tình nghi",
+14:"Thi thể Lorenz Rothvogel",
+15:"Bữa tối",
+16:"Giờ đi ngủ",
+22:"Giờ đi ngủ",
+10000:"",
+10010:"Thời tiết tệ quá, nhưng tôi vẫn phải đến phòng chép sách. Mong là sau chuyện tối qua mọi người đã nguôi giận.",
+10011:"Thầy Mathieu đã rung chuông nhà thờ sớm, và giờ có một sơ đang thét lên trong phòng họp. Tôi nên đến xem có chuyện gì.",
+10012:"Các thầy và các sơ phát hiện Lorenz bị sát hại trong phòng họp, còn Thầy Piero thì quỳ gần đó, tay cầm con dao dính máu.  Tôi không sao hiểu nổi, nhưng viện phụ đã ra lệnh cho tôi rời đi cho đến ngày mai.  Thầy Florian hứa sẽ lén cho tôi dự buổi khám nghiệm thi thể vào cuối ngày hôm nay.  Trong lúc chờ, thầy ấy khuyên tôi nên ngồi xuống ăn một bữa cho tử tế.\n\nTôi nên xem nhà Drucker có chừa chỗ cho tôi ở bàn ăn không.",
+10013:"Trong bữa trưa với Claus và Marie, chúng tôi đã bàn về bốn người có vẻ không ưa nam tước: Lucky Steinauer, bà góa Kemperyn, Mẹ Cecilia và Tu viện phó Ferenc. Tôi nên nói chuyện với từng người để xem ai trong số họ thật sự có lý do giết ông ta.",
+10014:"Thầy Florian muốn tôi có mặt khi khám nghiệm thi thể nam tước. Hoặc tôi cũng có thể bắt đầu điều tra bằng cách lần theo những manh mối khác. \n\nViện phụ không muốn thấy mặt tôi, nên nếu tôi quyết định đến gặp Thầy Florian thì phải ném một hòn sỏi nhỏ vào cửa sổ phòng chữa bệnh để thầy ấy chú ý.",
+10015:"Tôi nên tìm ai đó để ăn tối cùng. Phần lớn các gia đình trong thị trấn đều hiếu khách. Phu nhân Salomea cũng có thể muốn nói chuyện với tôi sau khi bà ấy đến nhà khách của tu viện. Có khi tôi còn có thể vào rừng thăm Smokey nữa.",
+10016:"Trời đã khuya. Tôi nên về nhà Gertner ngủ một giấc. Còn bao nhiêu việc phải làm nếu tôi muốn tìm ra kẻ thật sự đã giết nam tước.",
+10022:"Trời đã khuya. Tôi nên về nhà Gertner ngủ một giấc. Còn bao nhiêu việc phải làm nếu tôi muốn tìm ra kẻ thật sự đã giết nam tước.\n \n... nhưng tôi cũng có thể thử lẻn vào thư viện để xem mấy cuốn sổ sách kia. Làm gì bây giờ nhỉ...\n",
+}

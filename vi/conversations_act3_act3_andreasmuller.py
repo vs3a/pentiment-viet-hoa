@@ -1,0 +1,20 @@
+# -*- coding: utf-8 -*-
+T = {
+1:"... chào chị.",
+2:"Chào cậu Muller.",
+3:"Cứ gọi chị là Magdalene đi, Andreas.",
+4:"Mag-len.",
+5:"Gọi chị là Magda cũng được.",
+6:"Magda.",
+7:"Đúng rồi đó.",
+8:"Hôm nay em đang làm gì thế?",
+9:"Vẽ.",
+10:"...",
+12:"Có gì hay không?",
+13:"Không. Bí mật.",
+14:"Ồ! Chị hiểu rồi. Vậy chị để em yên nhé.",
+15:"... Mag-len.",
+16:"Chị giữ bí mật giỏi lắm.",
+17:"...",
+18:"<whisper>Em đang vẽ Süße</whisper>",
+}

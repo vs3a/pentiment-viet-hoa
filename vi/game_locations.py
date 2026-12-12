@@ -1,0 +1,22 @@
+# -*- coding: utf-8 -*-
+T = {
+1:'Nghĩa trang',2:'Bên ngoài',3:'Hầm rượu',4:'Lò mổ',5:'Thượng tu viện',6:'Nhà Viện phụ',7:'Chuồng gia súc',
+9:'Phòng họp',10:'Nhà thờ',11:'Hành lang tu viện',12:'Vườn nữ tu viện',13:'Phòng đàm đạo nữ tu viện',14:'Hầm mộ',
+15:'Phòng ngủ chung',16:'Old Bailey',17:'Nhà khách',18:'Sân và nhà rửa',19:'Bệnh xá',20:'Bếp và hầm rượu',
+21:'Vườn lớn',22:'Thư viện',23:'Phòng đàm đạo tu viện',24:'Nhà ăn',25:'Phòng thánh',26:'Phòng chép sách',
+27:'Miếu thờ',28:'Tháp',31:'Đi ngủ',32:'Tu viện Kiersau',33:'Thác nước',34:'Lò bánh nhà Alban',35:'Tàn tích La Mã',
+36:'Lò rèn nhà Schmidt',37:'Cây cầu',38:'Nhà Smokey',39:'Nhà thờ và nhà Drucker',40:'Bãi chung của thị trấn',
+41:'Frantz Bauer và bà góa Kemperyn',42:'Trang trại Gertner',43:'Trang trại Johan Bauer',44:'Miếu Thánh Satia',
+45:'Đồng cỏ',46:'Nhà Steinauer',47:'Cối xay',48:'Mỏ muối cũ',49:'Bà góa Kemperyn/Baltas',50:'Nhà Zimmermann',
+53:'Nhà Gertner',56:'Phòng khách nhà Gertner',57:'Nhà Drucker',58:'Nhà Ottilia',59:'Nhà Johan Bauer',
+60:'Hạ tu viện',61:'Khu rừng',62:'Nhà Tu viện phó',63:'Nhà Nữ tu viện phó',64:'Trung tâm thị trấn',
+65:'Phía nữ tu viện',66:'Quán trọ Bàn Tay Vàng',67:'Phòng trọ Bàn Tay Vàng',68:'Phòng ngủ nhà khách',
+69:'Núi Alps',70:'Đức Mẹ Mê Cung',71:'Hạ cống dẫn nước',72:'Thượng cống dẫn nước (nữ tu viện)',
+73:'Thượng cống dẫn nước (hầm mộ)',74:'Nymphaeum',75:'Bắc thị trấn',76:'Bể chứa nước',77:'Nhà Müller',
+78:'Nhà Isenkopf',79:'Nhà Stolz',81:'Tòa thị chính',82:'Tầng trên nhà Drucker',84:'Hang động',85:'Giếng mỏ',
+86:'Hành lang nữ tu viện',87:'Sân nữ tu viện',88:'Bếp nữ tu viện',89:'Xưởng vẽ nữ tu viện',90:'Nhà nguyện nữ tu viện',
+91:'Phòng họp nữ tu viện',92:'Mithraeum',93:'Nhà tắm',94:'Cống dẫn nước',95:'Hệ sưởi ngầm',96:'Hầm rượu tòa thị chính',
+97:'Bệ cối xay gió',98:'Phòng ngủ nhà Gertner',99:'Trang trại Brigita Baueryn',100:'Trang trại Martin Bauer',
+101:'Martin Bauer và bà góa Kemperyn',102:'Nhà Kreutzer',103:'Trang trại Hans Bauer',104:'Nhà Hans Bauer',
+105:'Nhà Frantz Bauer',106:'Nhà Martin Bauer',107:'Nhà Brigita Baueryn',
+}

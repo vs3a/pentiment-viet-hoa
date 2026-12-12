@@ -1,0 +1,21 @@
+# -*- coding: utf-8 -*-
+T = {
+2:"Andreas! Thầy mừng vì con sẽ dùng bữa tối với chúng ta... dù hoàn cảnh hẳn là có hơi lạ thường.",
+4:"Còn ở bàn của viện phụ thì không như vậy đâu. Con muốn nói bao nhiêu cũng được.",
+5:"Tiếc thật. Con lúc nào cũng thích trò chuyện với thầy.",
+6:"Con mong là mình không làm trò cười. Những người đó địa vị cao hơn con nhiều quá.",
+7:"Ước gì thầy ngồi thay chỗ con, thầy Piero. Thầy xứng đáng được vinh dự đó.",
+8:"Mà con xin lỗi vì cách tu viện phó đối xử với thầy. Thật không công bằng. Thật nhục nhã.",
+9:"Ôi không, không đâu con. Đừng lo cho thầy hay lòng tự trọng của thầy.",
+10:"Rồi khi con rời tu viện Kiersau và bỏ lại tất cả chúng ta, con có thể nhờ bạn con là Lorenz, nam tước Rothvogel, giúp đỡ con trên đường sự nghiệp.",
+11:"Ông ấy sai rồi, thầy biết mà. Ferenc nói thầy chậm chạp là sai.",
+12:"Lối vẽ của thầy chẳng có gì sai cả. Không phải cứ một ông quý tộc bảo nó \"cũ\" là nó cũ.",
+14:"Đừng bận lòng chuyện đó. Thời gian trôi qua với tất cả chúng ta, mọi thứ đổi thay, tương lai sẽ viết đè lên hiện tại.",
+15:"Giờ thầy phải nhanh chân tới nhà ăn với các anh em. Gặp con ở trong nhé.",
+17:"Thầy sẽ không nói chuyện với con được - không anh em nào được nói cả, nhưng có con ngồi cùng thì thật tốt.",
+18:"Có điều thầy... không khuyên con làm vậy đâu. Cha viện phụ không ưa chuyện tầm phào.",
+20:"Ăn tối cùng một viện phụ và một nhà quý tộc. Con có thể quen với chuyện này lắm đấy.",
+21:"Và thỉnh thoảng ai cũng cần nếm chút khiêm nhường để chân còn chạm đất.",
+22:"Không, Andreas, <green>con</green> mới là niềm tự hào của thầy. Thầy không dám nói đã dạy con được nhiều, nhưng thầy tự hào vì được biết con và tác phẩm của con.",
+23:"Con không cần sợ điều đó, bất cứ điều gì, miễn là con sống thật với chính mình và với <red>Chúa</red>.",
+}

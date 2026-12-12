@@ -1,0 +1,22 @@
+# -*- coding: utf-8 -*-
+T = {
+1:"Ồ, chào anh, Andreas.",
+2:"Chào anh, Andreas.",
+7:"Chào anh, Karl. Hôm nay trông anh bận rộn hơn mọi khi.",
+8:"Tôi đang chậm việc. Sáng nay tôi lên điện thờ Thánh Moritz để cầu xin ngài phù hộ.",
+9:"Tôi ở đó lâu đến nỗi cây nến thắp lên cháy gần hết! Giờ phải làm bù đây.",
+10:"Anh có hay lên điện thờ không?",
+11:"Tôi mà ngồi trong nhà thờ lâu thế thì chắc đã ngủ gật rồi.",
+12:"Anh sùng kính Thánh Moritz thật đáng nể. ",
+13:"Thường thì mỗi mùa thu tôi lên một lần, xin được mùa. Giờ Helena có mang, tôi cố tuần nào cũng lên cầu nguyện. ",
+15:"Ha ha! Thường thì tôi cũng thế, nhưng giờ Helena có mang rồi. Cẩn thận mấy cũng không thừa. ",
+16:"À, thì... Nói thật, tôi chỉ lên điện thờ thường xuyên hơn từ khi Helena có mang thôi. ",
+17:"Mẹ cô ấy từng sinh nở khó khăn, nên tôi hay đến viếng bàn tay Thánh Moritz và điện thờ Thánh Satia để xin các ngài phù hộ.",
+18:"Anh lo chuẩn bị cho đứa bé thì hơn là cầu khấn các thánh.",
+19:"Anh thật sự nghĩ các thánh sẽ nghe anh sao?",
+20:"Mong là các thánh nghe thấy lời anh cầu nguyện. ",
+22:"Bàn tay Thánh Moritz đã làm nhiều phép lạ ở Tassing. Nếu ngài làm lành được bàn tay một tu sĩ, thì chắc chắn ngài giúp được Helena. ",
+23:"... anh không biết các phép lạ của Thánh Moritz sao, Andreas? ",
+24:"Cảm ơn anh, Andreas. Tôi cũng mong thế. ",
+25:"Ngài từng làm lành bàn tay của một tu sĩ bị vu là kẻ trộm. Nếu ngài làm được thế, thì ngài giúp được Helena.",
+}

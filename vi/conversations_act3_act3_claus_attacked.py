@@ -1,0 +1,23 @@
+# -*- coding: utf-8 -*-
+T = {
+2:"Áaaa!",
+3:"Bố?",
+5:"<frantic>Bố ơi?!</frantic>",
+8:"",
+9:"<shake>Bố ơi!</shake>",
+10:"Magdalene...",
+12:"Có ai đó...",
+13:"Chuyện gì xảy ra vậy? Bố có sao không? Bố đang chảy máu!",
+14:"",
+16:"Magdalene... cẩn thận.",
+17:"Vâng. Con sẽ quay lại ngay, con hứa.",
+20:"Bố ơi!",
+21:"Cố lên, con đến đây!",
+22:"<whisper>Magdalene...</whisper>",
+23:"Con sẽ đi gọi bác sĩ Stolz. Bố cố đừng cử động nhé.",
+24:"Magdalene, không an toàn đâu! Kẻ đã tấn công bố...",
+25:"Vết thương này sâu quá, một mình con không lo nổi. Chúng ta <red>cần</red> bác sĩ Stolz.",
+27:"Con - con không thể cõng bố qua khắp thị trấn được! Con đi sẽ không lâu đâu, con thề. Xin bố cố chịu đựng.",
+29:"... đã vào nhà.... ",
+30:"Chúng đánh bố... vào đầu...",
+}
